@@ -2,7 +2,7 @@ import { useState } from "react";
 import DesktopNav from "./DesktopNav";
 import MobileNav from "./MobileNav";
 
-function Header() {
+function Header({ navTabs, navigate }) {
 
     const [openMenu, setOpenMenu] = useState(false);
 
@@ -18,7 +18,7 @@ function Header() {
             <MobileNav openMenu={openMenu} handleMenuOpen={handleMenuOpen} />
 
             {/* DESKTOP NAV */}
-            <DesktopNav />
+            <DesktopNav navTabs={navTabs} navigate={navigate} />
         </header>
     );
 }
