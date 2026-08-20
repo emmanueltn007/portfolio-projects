@@ -1,6 +1,6 @@
 function Hero() {
     return (
-        <section className="flex flex-col gap-8">
+        <section className="flex flex-col gap-8 mt-32">
             <div className="flex gap-4 justify-center items-center">
                 <input className="border border-blue-400 pl-2 pr-8 py-2 rounded-md outline-none cursor-pointer" type="text" placeholder="Search for a job" />
                 <button className="text-white bg-blue-400 font-bold px-4 py-2 rounded-md cursor-pointer">Search</button>

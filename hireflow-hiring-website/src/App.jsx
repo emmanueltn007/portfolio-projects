@@ -3,12 +3,12 @@ import Hero from "./components/Hero";
 
 function App () {
   return (
-    <>
+    <div className="px-16 py-4">
       <Header />
       <main>
         <Hero />
       </main>
-    </>
+    </div>
   );
 }
 
