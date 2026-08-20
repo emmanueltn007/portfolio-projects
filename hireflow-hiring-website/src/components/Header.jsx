@@ -11,7 +11,7 @@ function Header() {
     }
 
     return (
-        <header className="flex justify-between items-center">
+        <header className="flex justify-between items-center relative">
             <img className="h-12" src="./images/logo.png" alt="hireflow's logo" />
 
             {/* MOBILE NAV */}
