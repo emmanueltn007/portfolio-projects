@@ -5,6 +5,9 @@ import Hero from "./components/Hero";
 import Jobs from "./components/Jobs"
 import Resources from "./components/Resources"
 import About from "./components/About"
+import SignIn from "./components/SignIn";
+import RecruiterSignInPage from "./components/RecruiterSignInPage";
+import JobseekerSignInPage from "./components/JobseekerSignInPage";
 
 function App () {
 
@@ -29,13 +32,16 @@ function App () {
   return (
     <div className="px-16 py-4">
       <Header navTabs={navTabs} navigate={navigate} />
-      <main>
+      <main className="">
         <Routes>
           <Route path="/" element={<Hero />} />
           <Route path="/jobs" element={<Jobs />} />
           <Route path="/companies" element={<Companies />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/about" element={<About />} />
+          <Route path="/sign_in" element={<SignIn navigate={navigate} />} />
+          <Route path="/sign_in/recruiter_sign_in" element={<RecruiterSignInPage />} />
+          <Route path="/sign_in/jobseeker_sign_in" element={<JobseekerSignInPage />} />
         </Routes>
       </main>
     </div>
