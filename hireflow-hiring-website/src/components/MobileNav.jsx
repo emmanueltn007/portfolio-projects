@@ -11,7 +11,7 @@ function MobileNav({ openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate })
 
             <div className={`bg-white flex flex-col gap-4 pt-8 text-blue-400 text-base font-semibold w-full h-screen absolute z-30 top-full transition-all duration-300 ease-in-out ${openMenu === true ? "translate-x-0 left-0" : "translate-x-full"}`}>
                 {navTabs.map((tab, index) => {
-                    function handleNavigate () {
+                    function handleNavigate() {
                         navigate(tab.path);
                     }
 
