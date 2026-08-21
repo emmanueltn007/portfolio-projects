@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Routes, Route, useNavigate } from "react-router";
 import Companies from "./components/Companies"
 import Header from "./components/Header";
@@ -8,8 +9,10 @@ import About from "./components/About"
 import SignIn from "./components/SignIn";
 import RecruiterSignInPage from "./components/RecruiterSignInPage";
 import JobseekerSignInPage from "./components/JobseekerSignInPage";
+import Dashboard from "./components/Dashboard";
 
 function App () {
+  const [ isSignedIn, setIsSIgnedIn ] = useState(false);
 
   const navTabs = [
     {
@@ -30,7 +33,7 @@ function App () {
   const navigate = useNavigate();
 
   return (
-    <div className="px-16 py-4">
+    <div className="py-4">
       <Header navTabs={navTabs} navigate={navigate} />
       <main className="">
         <Routes>
@@ -41,7 +44,8 @@ function App () {
           <Route path="/about" element={<About />} />
           <Route path="/sign_in" element={<SignIn navigate={navigate} />} />
           <Route path="/sign_in/recruiter_sign_in" element={<RecruiterSignInPage />} />
-          <Route path="/sign_in/jobseeker_sign_in" element={<JobseekerSignInPage />} />
+          <Route path="/sign_in/jobseeker_sign_in" element={<JobseekerSignInPage isSignedIn={isSignedIn} setIsSIgnedIn={setIsSIgnedIn} />} />
+          <Route path="/sign_in/jobseeker_sign_in/dashboard" element={<Dashboard />} />
         </Routes>
       </main>
     </div>

@@ -1,11 +1,13 @@
 import { useState } from "react";
+import { useNavigate } from "react-router";
 
-function SignInForm() {
+function SignInForm({ isSignedIn, setIsSIgnedIn }) {
     const [ email, setEmail ] = useState("");
     const [ password, setPassword ] = useState("");
-    const [ isSignedIn, setIsSIgnedIn ] = useState(false);
     const [ error, setError ] = useState("");
     const [success, setSuccess] = useState("");
+
+    const navigate = useNavigate();
 
     function handleSignInSubmit (e) {
         e.preventDefault(e);
@@ -14,10 +16,6 @@ function SignInForm() {
 
         if (email === "" || password === "") {
             setError("Please sure your email and password fields are filled!");
-
-            console.log(error);
-
-            console.log(email);
         } else if (!validEmail.test(email)) {
             setError("Please enter a valid email!");
         } else {
@@ -27,13 +25,12 @@ function SignInForm() {
 
             setIsSIgnedIn(!isSignedIn);
 
-            setSuccess("Success, Redirecting ...");
+            setInterval(() => {
+                setSuccess("Success, Redirecting ...");
+                navigate("/sign_in/jobseeker_sign_in/dashboard")
+            }, 5000);
 
             setError("");
-
-            console.log(email);
-
-            console.log("You're now signed in!");
         }
     }
 

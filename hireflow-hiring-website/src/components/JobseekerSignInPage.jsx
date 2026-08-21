@@ -1,8 +1,8 @@
 import SignInForm from "./SignInForm";
 
-function JobseekerSignInPage () {
+function JobseekerSignInPage ({ isSignedIn, setIsSignedIn }) {
     return (
-        <SignInForm />
+        <SignInForm isSignedIn={isSignedIn} setIsSIgnedIn={setIsSignedIn} />
     );
 }
 
