@@ -1,3 +1,5 @@
+import NavButtons from "./NavButtons";
+
 function DesktopNav({ navTabs, navigate }) {
     return (
         <nav className="flex gap-8 max-lg:hidden">
@@ -8,14 +10,7 @@ function DesktopNav({ navTabs, navigate }) {
                     );
                 })}
             </div>
-            <div className="flex items-center gap-4">
-                <button onClick={() => navigate("/sign_in")} className="text-white bg-blue-400 font-bold px-4 py-2 rounded-md cursor-pointer">
-                    Sign In
-                </button>
-                <button  className="text-white bg-blue-400 font-bold px-4 py-2 rounded-md cursor-pointer">
-                    Get Started
-                </button>
-            </div>
+            <NavButtons />
         </nav>
     );
 }

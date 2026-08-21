@@ -1,4 +1,6 @@
-function MobileNav({ openMenu, handleMenuOpen }) {
+import NavButtons from "./NavButtons";
+
+function MobileNav({ openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate }) {
     return (
         <nav className="lg:hidden">
             <button className="flex flex-col gap-1.5 cursor-pointer" onClick={() => handleMenuOpen()}>
@@ -8,19 +10,17 @@ function MobileNav({ openMenu, handleMenuOpen }) {
             </button>
 
             <div className={`bg-white flex flex-col gap-4 pt-8 text-blue-400 text-base font-semibold w-full h-screen absolute z-30 top-full transition-all duration-300 ease-in-out ${openMenu === true ? "translate-x-0 left-0" : "translate-x-full"}`}>
-                <a className="relative after:content-[''] after:absolute after:-bottom-1 after:h-0.5 after:w-0 after:rounded-md after:bg-blue-400 after:left-1/2 after:-translate-x-1/2 hover:after:w-full after:transition-all after:duration-150 after:ease-in-out" href="#">Jobs</a>
-                <a className="relative after:content-[''] after:absolute after:-bottom-1 after:h-0.5 after:w-0 after:rounded-md after:bg-blue-400 after:left-1/2 after:-translate-x-1/2 hover:after:w-full after:transition-all after:duration-150 after:ease-in-out" href="#">Companies</a>
-                <a className="relative after:content-[''] after:absolute after:-bottom-1 after:h-0.5 after:w-0 after:rounded-md after:bg-blue-400 after:left-1/2 after:-translate-x-1/2 hover:after:w-full after:transition-all after:duration-150 after:ease-in-out" href="#">Resources</a>
-                <a className="relative after:content-[''] after:absolute after:-bottom-1 after:h-0.5 after:w-0 after:rounded-md after:bg-blue-400 after:left-1/2 after:-translate-x-1/2 hover:after:w-full after:transition-all after:duration-150 after:ease-in-out" href="#">About</a>
+                {navTabs.map((tab, index) => {
+                    function handleNavigate () {
+                        navigate(tab.path);
+                    }
 
-                <div className="flex items-center gap-4">
-                    <button className="text-white bg-blue-400 font-bold px-4 py-2 rounded-md cursor-pointer">
-                        Sign In
-                    </button>
-                    <button className="text-white bg-blue-400 font-bold px-4 py-2 rounded-md cursor-pointer">
-                        Get Started
-                    </button>
-                </div>
+                    return (
+                        <a onClick={() => handleNavigate()} key={index} className="" href="#">{tab.navName}</a>
+                    );
+                })}
+
+                <NavButtons />
             </div>
         </nav>
     );

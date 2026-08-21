@@ -15,7 +15,7 @@ function Header({ navTabs, navigate }) {
             <img className="h-12" src="./images/logo.png" alt="hireflow's logo" />
 
             {/* MOBILE NAV */}
-            <MobileNav openMenu={openMenu} handleMenuOpen={handleMenuOpen} />
+            <MobileNav openMenu={openMenu} setOpenMenu navTabs={navTabs} handleMenuOpen={handleMenuOpen} navigate={navigate} />
 
             {/* DESKTOP NAV */}
             <DesktopNav navTabs={navTabs} navigate={navigate} />
