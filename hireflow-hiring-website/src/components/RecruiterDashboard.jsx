@@ -1,4 +1,4 @@
-function Dashboard () {
+function RecruiterDashboard() {
     return (
         <section className="grid grid-cols-4 h-screen">
             <div className="col-span-1 bg-blue-200">
@@ -20,4 +20,4 @@ function Dashboard () {
     );
 }
 
-export default Dashboard
+export default RecruiterDashboard

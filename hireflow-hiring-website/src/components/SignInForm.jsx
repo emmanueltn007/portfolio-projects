@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router";
 
-function SignInForm({ isSignedIn, setIsSIgnedIn }) {
+function SignInForm() {
     const [ email, setEmail ] = useState("");
     const [ password, setPassword ] = useState("");
     const [ error, setError ] = useState("");
@@ -22,8 +22,6 @@ function SignInForm({ isSignedIn, setIsSIgnedIn }) {
             setEmail("");
 
             setPassword("");
-
-            setIsSIgnedIn(!isSignedIn);
 
             setInterval(() => {
                 setSuccess("Success, Redirecting ...");
