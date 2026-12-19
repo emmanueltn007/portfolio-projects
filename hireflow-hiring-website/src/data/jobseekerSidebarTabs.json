@@ -1,0 +1,11 @@
+[
+    {"id": 1, "label": "Find Jobs"},
+    {"id": 2, "label": "Saved Jobs"},
+    {"id": 3, "label": "Applications"},
+    {"id": 4, "label": "Recommended"},
+    {"id": 5, "label": "Messages"},
+    {"id": 6, "label": "Resume"},
+    {"id": 7, "label": "Job Alerts"},
+    {"id": 8, "label": "My Profile"},
+    {"id": 9, "label": "Settings"}
+]
