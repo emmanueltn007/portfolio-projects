@@ -6,13 +6,7 @@ function RecruiterDashboard() {
 
                 <ul className="flex flex-col gap-2">
                     <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-1</li>
-                    <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-2</li>
-                    <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-3</li>
-                    <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-4</li>
-                    <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-5</li>
-                    <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-6</li>
-                    <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-7</li>
-                    <li className="border-b border-b-gray-600 pb-2 cursor-pointer">Item-8</li>
+                    
                 </ul>
             </div>
             <div className="col-span-3 bg-blue-400"></div>

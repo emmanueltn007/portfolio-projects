@@ -3,7 +3,7 @@ import jobseekerTabs from "../data/jobseekerTabs.json"
 
 function JobseekerDashboard() {
     return (
-        <section className="grid grid-cols-5 h-screen">
+        <section className="grid grid-cols-5 gap-2 h-screen">
             <div className="col-span-1 bg-gray-400 p-2 flex flex-col gap-2">
                 <h2 className="text-2xl font-bold text-white">Dashboard</h2>
                 
@@ -19,7 +19,7 @@ function JobseekerDashboard() {
                     })}
                 </ul>
             </div>
-            <div className="col-span-4 bg-blue-400">
+            <div className="flex flex-col col-span-4 bg-blue-400">
 
                 {/* TABS */}
 
@@ -32,7 +32,18 @@ function JobseekerDashboard() {
                         )
                     })}
                 </ul>
-                <div></div>
+                <div className="grid grid-cols-3 grid-rows-5 gap-2 p-2 h-full">
+                    <div className="bg-white col-span-2 row-span-3 row-start-1">1</div>
+                    <div className="bg-white col-span-1 row-span-3 row-start-1">2</div>
+                    <div className="bg-white col-span-3 row-start-4 p-2">
+                        <h4>
+                        </h4>
+                        <div className="grid grid-cols-2 gap-1 h-full">
+                            <div className="bg-blue-300"></div>
+                            <div className="bg-blue-300"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     );
