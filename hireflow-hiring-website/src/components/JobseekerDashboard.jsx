@@ -3,10 +3,10 @@ import jobseekerTabs from "../data/jobseekerTabs.json"
 
 function JobseekerDashboard() {
     return (
-        <section className="md:grid md:grid-cols-5 gap-2 h-screen">
-            <div className="col-span-1 bg-gray-400 p-2 flex-col gap-2 max-sm:hidden md:flex">
+        <section className="lg:grid lg:grid-cols-5 gap-2 h-screen">
+            <div className="col-span-1 col-end-2 bg-gray-400 p-2 lg:flex flex-col gap-2 hidden">
                 <h2 className="text-2xl font-bold text-white">Dashboard</h2>
-                
+
                 {/* SIDEBAR LINKS */}
 
                 <ul className="flex flex-col gap-2">
@@ -19,14 +19,14 @@ function JobseekerDashboard() {
                     })}
                 </ul>
             </div>
-            <div className="flex flex-col col-span-4 bg-blue-400 h-full">
+            <div className="flex flex-col col-span-4 col-start-2 bg-blue-400 h-full">
 
                 {/* TABS */}
 
-                <ul className="grid grid-cols-2 max-sm:grid-rows-2 md:grid-cols-3 gap-4 justify-between items-center p-2">
+                <ul className="grid grid-cols-2 max-md:grid-rows-2 lg:grid-cols-3 gap-4 justify-between items-center p-2">
                     {jobseekerTabs.map((tab) => {
                         return (
-                            <li key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer p-2 flex items-center justify-center rounded-sm ${tab.id < 3 ? "col-span-1 row-span-1 row-start-1" : "col-span-2 row-span-1 row-start-2"}`}>
+                            <li key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer p-2 flex items-center justify-center rounded-sm ${tab.id < 3 ? "max-md:col-span-1 max-md:row-span-1 max-md:row-start-1" : "max-md:col-span-2 max-md:row-span-1 max-md:row-start-2"}`}>
                                 {tab.label}
                             </li>
                         )

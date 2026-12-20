@@ -84,7 +84,7 @@ function App() {
   const navigate = useNavigate();
 
   return (
-    <div>
+    <div className="overflow-x-hidden h-screen">
       <Header navTabs={navTabs} navigate={navigate} />
       <main>
         {/* <JobseekerDashboard /> */}
