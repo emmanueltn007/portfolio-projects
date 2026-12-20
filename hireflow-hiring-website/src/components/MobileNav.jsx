@@ -15,9 +15,19 @@ function MobileNav({ openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate })
 
                     return (
                         <a onClick={() => handleNavigate()} key={index} className="border-b border-b-blue-400 pb-2" href="#">{tab.navName}</a>
-                        
+
                     );
                 })}
+
+                <div className="flex flex-col lg:flex-row items-center gap-4 ">
+                    <button onClick={() => navigate("/jobseeker_dashboard")} className="text-white bg-blue-400 font-bold px-4 py-2 rounded-md cursor-pointer max-lg:w-full">
+                        Jobseeker
+                    </button>
+
+                    <button onClick={() => navigate("/recruiter_dashboard")} className="text-white bg-blue-400 font-bold px-4 py-2 rounded-md cursor-pointer max-lg:w-full">
+                        Recruiter
+                    </button>
+                </div>
             </div>
         </nav>
     );
