@@ -1,17 +1,7 @@
-function Jobs ({ recruitersList, loading }) {
-    
-    if (loading) <p>Loading...</p>
+function Jobs () {
 
     return (
-        <section>
-            {recruitersList.map((recruiter) => {
-                <div key={recruiter.job_id}>
-                    <h3>
-                        {recruiter.company_name}
-                    </h3>
-                </div>
-            })}
-        </section>
+        <h1 className="text-5xl">This Is The Jobs Section</h1>
     );
 }
 

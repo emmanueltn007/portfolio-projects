@@ -1,17 +1,14 @@
 
 import { Routes, Route, useNavigate } from "react-router";
-// import Companies from "./components/Companies"
+import Companies from "./components/Companies"
 import Header from "./components/Header";
-// import Hero from "./components/Hero";
-// import Jobs from "./components/Jobs"
-// import Resources from "./components/Resources"
-// import About from "./components/About"
-// import SignIn from "./components/SignIn";
-// import RecruiterSignInPage from "./components/RecruiterSignInPage";
-// import JobseekerSignInPage from "./components/JobseekerSignInPage";
+import Hero from "./components/Hero";
+import Jobs from "./components/Jobs"
+import Resources from "./components/Resources"
+import About from "./components/About"
 // import { useEffect, useState } from "react";
 import JobseekerDashboard from "./components/JobseekerDashboard";
-// import RecruiterDashboard from "./components/RecruiterDashboard";
+import RecruiterDashboard from "./components/RecruiterDashboard";
 
 // function App () {
 //   const [ recruitersList, setRecruitersList ] = useState([]);
@@ -90,7 +87,16 @@ function App() {
     <div>
       <Header navTabs={navTabs} navigate={navigate} />
       <main>
-        <JobseekerDashboard />
+        {/* <JobseekerDashboard /> */}
+        <Routes>
+          <Route path="/" element={<Hero />} />
+          <Route path="/jobs" element={<Jobs />} />
+          <Route path="/companies" element={<Companies />} />
+          <Route path="/resources" element={<Resources />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/jobseeker_dashboard" element={<JobseekerDashboard />} />
+          <Route path="/recruiter_dashboard" element={<RecruiterDashboard />} />
+        </Routes>
       </main>
     </div>
 

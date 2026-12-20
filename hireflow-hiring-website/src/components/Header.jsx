@@ -11,7 +11,7 @@ function Header({ navTabs, navigate }) {
     }
 
     return (
-        <header className="flex justify-between items-center relative">
+        <header className="flex justify-between items-center relative p-2">
             <img className="h-12" src="./images/logo.png" alt="hireflow's logo" />
 
             {/* MOBILE NAV */}

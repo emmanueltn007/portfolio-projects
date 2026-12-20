@@ -1,5 +1,3 @@
-import NavButtons from "./NavButtons";
-
 function MobileNav({ openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate }) {
     return (
         <nav className="lg:hidden">
@@ -20,8 +18,6 @@ function MobileNav({ openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate })
                         
                     );
                 })}
-
-                <NavButtons />
             </div>
         </nav>
     );
