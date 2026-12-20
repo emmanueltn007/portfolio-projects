@@ -1,0 +1,10 @@
+[
+    {"id": 1, "label": "Jobs"},
+    {"id": 2, "label": "Applicants"},
+    {"id": 3, "label": "Interviews"},
+    {"id": 4, "label": "Messages"},
+    {"id": 5, "label": "Analytics"},
+    {"id": 6, "label": "Company"},
+    {"id": 7, "label": "Team"},
+    {"id": 8, "label": "Settings"}
+]
