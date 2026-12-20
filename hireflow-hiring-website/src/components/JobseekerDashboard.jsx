@@ -26,7 +26,7 @@ function JobseekerDashboard() {
                 <ul className="grid grid-cols-2 max-md:grid-rows-2 lg:grid-cols-3 gap-4 justify-between items-center p-2">
                     {jobseekerTabs.map((tab) => {
                         return (
-                            <li key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer p-2 flex items-center justify-center rounded-sm ${tab.id < 3 ? "max-md:col-span-1 max-md:row-span-1 max-md:row-start-1" : "max-md:col-span-2 max-md:row-span-1 max-md:row-start-2"}`}>
+                            <li key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer p-2 flex items-center justify-center rounded-sm ${tab.id < 3 ? "max-lg:col-span-1 max-lg:row-span-1 max-lg:row-start-1" : "max-lg:col-span-2 max-lg:row-span-1 max-:row-start-2"}`}>
                                 {tab.label}
                             </li>
                         )
