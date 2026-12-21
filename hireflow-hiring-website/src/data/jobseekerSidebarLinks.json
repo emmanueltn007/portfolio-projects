@@ -1,11 +1,11 @@
 [
-    {"id": 1, "label": "Find Jobs"},
-    {"id": 2, "label": "Saved Jobs"},
-    {"id": 3, "label": "Applications"},
-    {"id": 4, "label": "Recommended"},
-    {"id": 5, "label": "Messages"},
-    {"id": 6, "label": "Resume"},
-    {"id": 7, "label": "Job Alerts"},
-    {"id": 8, "label": "My Profile"},
-    {"id": 9, "label": "Settings"}
+    {"id": 1, "label": "Find Jobs", "path": "/jobseeker_dashboard/find_jobs"},
+    {"id": 2, "label": "Saved Jobs", "path": "/jobseeker_dashboard/saved_jobs"},
+    {"id": 3, "label": "Applications", "path": "/jobseeker_dashboard/applications"},
+    {"id": 4, "label": "Recommended", "path": "/jobseeker_dashboard/recommended"},
+    {"id": 5, "label": "Messages", "path": "/jobseeker_dashboard/messages"},
+    {"id": 6, "label": "Resume", "path": "/jobseeker_dashboard/resume"},
+    {"id": 7, "label": "Job Alerts", "path": "/jobseeker_dashboard/job_alerts"},
+    {"id": 8, "label": "My Profile", "path": "/jobseeker_dashboard/my_profile"},
+    {"id": 9, "label": "Settings", "path": "/jobseeker_dashboard/settings"}
 ]

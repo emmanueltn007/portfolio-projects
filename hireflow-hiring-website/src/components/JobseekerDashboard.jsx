@@ -1,7 +1,21 @@
+import { Route } from "react-router";
+import { Routes } from "react-router";
 import jobseekerSidebarLinks from "../data/jobseekerSidebarLinks.json"
+import Jobs from "./Jobs";
 import jobseekerTabs from "../data/jobseekerTabs.json"
+import JobseekerOverview from "./jobseeker_dashboard_components/JobseekerOverview";
+import SavedJobs from "./jobseeker_dashboard_components/SavedJobs"
+import Applications from "./jobseeker_dashboard_components/Applications"
+import Recommended from "./jobseeker_dashboard_components/Recommended"
+import Messages from "./jobseeker_dashboard_components/Messages"
+import Resume from "./jobseeker_dashboard_components/Resume"
+import JobAlerts from "./jobseeker_dashboard_components/JobAlerts"
+import MyProfile from "./jobseeker_dashboard_components/MyProfile"
+import Settings from "./jobseeker_dashboard_components/Settings"
 
-function JobseekerDashboard() {
+
+function JobseekerDashboard({ navigate }) {
+
     return (
         <section className="lg:grid lg:grid-cols-5 gap-2 h-screen">
             <div className="col-span-1 col-end-2 bg-gray-400 p-2 lg:flex flex-col gap-2 hidden">
@@ -12,39 +26,28 @@ function JobseekerDashboard() {
                 <ul className="flex flex-col gap-2">
                     {jobseekerSidebarLinks.map((link) => {
                         return (
-                            <li key={link.id} className="font-bold text-gray-600 bg-white p-2 cursor-pointer rounded-sm">
+                            <li onClick={() => navigate(link.path)} key={link.id} className="font-bold text-gray-600 bg-white p-2 cursor-pointer rounded-sm">
                                 {link.label}
                             </li>
                         )
                     })}
                 </ul>
             </div>
-            <div className="flex flex-col col-span-4 col-start-2 bg-blue-400 h-full">
-
-                {/* TABS */}
-
-                <ul className="grid grid-cols-2 max-md:grid-rows-2 lg:grid-cols-3 gap-4 justify-between items-center p-2">
-                    {jobseekerTabs.map((tab) => {
-                        return (
-                            <li key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer p-2 flex items-center justify-center rounded-sm ${tab.id < 3 ? "max-lg:col-span-1 max-lg:row-span-1 max-lg:row-start-1" : "max-lg:col-span-2 max-lg:row-span-1 max-:row-start-2"}`}>
-                                {tab.label}
-                            </li>
-                        )
-                    })}
-                </ul>
-                <div className="grid grid-cols-1 grid-rows-10 md:grid-cols-3 md:grid-rows-5 gap-2 p-2 h-full">
-                    <div className="bg-white col-span-1 row-span-4 row-start-1 md:col-span-2 md:row-span-3 md:row-start-1">1</div>
-                    <div className="bg-white col-span-1 row-span-4 row-start-5 md:col-span-1 md:row-span-3 md:row-start-1">2</div>
-                    <div className="bg-white col-span-1 row-span-2 row-start-9 md:col-span-3 md:row-start-4 p-2">
-                        <h4>
-                        </h4>
-                        <div className="grid grid-cols-2 gap-1 h-full">
-                            <div className="bg-blue-300"></div>
-                            <div className="bg-blue-300"></div>
-                        </div>
-                    </div>
-                </div>
+            <div className="flex flex-col col-span-4 col-start-2 h-full">
+                <Routes>
+                    <Route index element={<JobseekerOverview jobseekerTabs={jobseekerTabs} />} />
+                    <Route path="/find_jobs" element={<Jobs />} />
+                    <Route path="/saved_jobs" element={<SavedJobs />} />
+                    <Route path="/applications" element={<Applications />} />
+                    <Route path="/recommended" element={<Recommended />} />
+                    <Route path="/messages" element={<Messages />} />
+                    <Route path="/resume" element={<Resume />} />
+                    <Route path="/job_alerts" element={<JobAlerts />} />
+                    <Route path="/my_profile" element={<MyProfile />} />
+                    <Route path="/settings" element={<Settings />} />
+                </Routes>
             </div>
+
         </section>
     );
 }

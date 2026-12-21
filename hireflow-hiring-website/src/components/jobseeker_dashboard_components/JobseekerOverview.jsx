@@ -1,0 +1,32 @@
+function JobseekerOverview({ jobseekerTabs }) {
+    return (
+        <div className="flex flex-col col-span-4 col-start-2 bg-blue-400 h-full">
+
+            {/* TABS */}
+
+            <ul className="grid grid-cols-2 max-md:grid-rows-2 lg:grid-cols-3 gap-4 justify-between items-center p-2">
+                {jobseekerTabs.map((tab) => {
+                    return (
+                        <li key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer p-2 flex items-center justify-center rounded-sm ${tab.id < 3 ? "max-lg:col-span-1 max-lg:row-span-1 max-lg:row-start-1" : "max-lg:col-span-2 max-lg:row-span-1 max-:row-start-2"}`}>
+                            {tab.label}
+                        </li>
+                    )
+                })}
+            </ul>
+            <div className="grid grid-cols-1 grid-rows-10 md:grid-cols-3 md:grid-rows-5 gap-2 p-2 h-full">
+                <div className="bg-white col-span-1 row-span-4 row-start-1 md:col-span-2 md:row-span-3 md:row-start-1">1</div>
+                <div className="bg-white col-span-1 row-span-4 row-start-5 md:col-span-1 md:row-span-3 md:row-start-1">2</div>
+                <div className="bg-white col-span-1 row-span-2 row-start-9 md:col-span-3 md:row-start-4 p-2">
+                    <h4>
+                    </h4>
+                    <div className="grid grid-cols-2 gap-1 h-full">
+                        <div className="bg-blue-300"></div>
+                        <div className="bg-blue-300"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
+
+export default JobseekerOverview

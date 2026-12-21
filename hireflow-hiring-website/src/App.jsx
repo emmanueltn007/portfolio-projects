@@ -6,7 +6,6 @@ import Hero from "./components/Hero";
 import Jobs from "./components/Jobs"
 import Resources from "./components/Resources"
 import About from "./components/About"
-// import { useEffect, useState } from "react";
 import JobseekerDashboard from "./components/JobseekerDashboard";
 import RecruiterDashboard from "./components/RecruiterDashboard";
 
@@ -40,29 +39,6 @@ import RecruiterDashboard from "./components/RecruiterDashboard";
 
 //   console.log("Checking 2")
 
-//   return (
-//     <div className="py-4">
-//       <Header navTabs={navTabs} navigate={navigate} />
-//       <main className="">
-//         <Routes>
-//           <Route path="/" element={<Hero />} />
-//           <Route path="/jobs" element={<Jobs recruitersList={recruitersList} loading={loading} />} />
-//           <Route path="/companies" element={<Companies />} />
-//           <Route path="/resources" element={<Resources />} />
-//           <Route path="/about" element={<About />} />
-//           <Route path="/sign_in" element={<SignIn navigate={navigate} />} />
-//           <Route path="/sign_in/recruiter_sign_in" element={<RecruiterSignInPage />} />
-//           <Route path="/sign_in/jobseeker_sign_in" element={<JobseekerSignInPage />} />
-//           <Route path="/sign_in/jobseeker_sign_in/dashboard" element={<JobseekerDashboard />} />
-//           <Route path="/sign_in/recruiter_sign_in/dashboard" element={<RecruiterDashboard />} />
-//         </Routes>
-//       </main>
-//     </div>
-//   );
-// }
-
-// export default App
-
 function App() {
 
   const navTabs = [
@@ -87,14 +63,13 @@ function App() {
     <div className="overflow-x-hidden h-screen">
       <Header navTabs={navTabs} navigate={navigate} />
       <main>
-        {/* <JobseekerDashboard /> */}
         <Routes>
           <Route path="/" element={<Hero />} />
           <Route path="/jobs" element={<Jobs />} />
           <Route path="/companies" element={<Companies />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/about" element={<About />} />
-          <Route path="/jobseeker_dashboard" element={<JobseekerDashboard />} />
+          <Route path="/jobseeker_dashboard/*" element={<JobseekerDashboard navigate={navigate} />} />
           <Route path="/recruiter_dashboard" element={<RecruiterDashboard />} />
         </Routes>
       </main>
