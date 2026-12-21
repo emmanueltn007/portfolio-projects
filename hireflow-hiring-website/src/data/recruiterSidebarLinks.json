@@ -1,10 +1,10 @@
 [
-    {"id": 1, "label": "Jobs"},
-    {"id": 2, "label": "Applicants"},
-    {"id": 3, "label": "Interviews"},
-    {"id": 4, "label": "Messages"},
-    {"id": 5, "label": "Analytics"},
-    {"id": 6, "label": "Company"},
-    {"id": 7, "label": "Team"},
-    {"id": 8, "label": "Settings"}
+    {"id": 1, "label": "Jobs", "path": "/recruiter_dashboard/jobs_recruiter"},
+    {"id": 2, "label": "Applicants", "path": "/recruiter_dashboard/applicants"},
+    {"id": 3, "label": "Interviews", "path": "/recruiter_dashboard/interviews"},
+    {"id": 4, "label": "Messages", "path": "/recruiter_dashboard/messages_recruiter"},
+    {"id": 5, "label": "Analytics", "path": "/recruiter_dashboard/analytics"},
+    {"id": 6, "label": "Company", "path": "/recruiter_dashboard/company"},
+    {"id": 7, "label": "Team", "path": "/recruiter_dashboard/team"},
+    {"id": 8, "label": "Settings", "path": "/recruiter_dashboard/settings_recruiter"}
 ]

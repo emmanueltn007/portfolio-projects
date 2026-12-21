@@ -70,7 +70,7 @@ function App() {
           <Route path="/resources" element={<Resources />} />
           <Route path="/about" element={<About />} />
           <Route path="/jobseeker_dashboard/*" element={<JobseekerDashboard navigate={navigate} />} />
-          <Route path="/recruiter_dashboard" element={<RecruiterDashboard />} />
+          <Route path="/recruiter_dashboard/*" element={<RecruiterDashboard navigate={navigate} />} />
         </Routes>
       </main>
     </div>
