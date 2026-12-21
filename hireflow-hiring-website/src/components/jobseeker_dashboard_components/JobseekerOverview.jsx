@@ -70,9 +70,10 @@ function JobseekerOverview({ jobseekerTabs, recruiters }) {
 
                 </div>
                 <div className="bg-white col-span-1 row-span-2 row-start-9 md:col-span-3 md:row-start-4 p-4 rounded-sm">
-                    <h4>
-                    </h4>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 h-full">
+                    <h3 className="text-2xl text-gray-600 font-bold">
+                        Recommended Jobs
+                    </h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                         {recruiters.slice(0,3).map((job) => {
                             return (
                                 <div className="flex flex-col gap-2 bg-gray-100 rounded-sm p-4">

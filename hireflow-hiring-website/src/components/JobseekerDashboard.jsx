@@ -41,7 +41,7 @@ function JobseekerDashboard({ navigate }) {
                 <Routes>
                     <Route index element={<JobseekerOverview jobseekerTabs={jobseekerTabs} recruiters={recruiters} />} />
                     <Route path="/find_jobs" element={<Jobs />} />
-                    <Route path="/saved_jobs" element={<SavedJobs />} />
+                    <Route path="/saved_jobs" element={<SavedJobs recruiters={recruiters} />} />
                     <Route path="/applications" element={<Applications />} />
                     <Route path="/recommended" element={<Recommended />} />
                     <Route path="/messages" element={<Messages />} />
