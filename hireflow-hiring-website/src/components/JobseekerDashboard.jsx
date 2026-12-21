@@ -1,6 +1,7 @@
 import { Route } from "react-router";
 import { Routes } from "react-router";
 import jobseekerSidebarLinks from "../data/jobseekerSidebarLinks.json"
+import recruiters from "../data/recruiters.json"
 import Jobs from "./Jobs";
 import jobseekerTabs from "../data/jobseekerTabs.json"
 import JobseekerOverview from "./jobseeker_dashboard_components/JobseekerOverview";
@@ -38,7 +39,7 @@ function JobseekerDashboard({ navigate }) {
 
             <div className="flex flex-col col-span-4 col-start-2">
                 <Routes>
-                    <Route index element={<JobseekerOverview jobseekerTabs={jobseekerTabs} />} />
+                    <Route index element={<JobseekerOverview jobseekerTabs={jobseekerTabs} recruiters={recruiters} />} />
                     <Route path="/find_jobs" element={<Jobs />} />
                     <Route path="/saved_jobs" element={<SavedJobs />} />
                     <Route path="/applications" element={<Applications />} />
