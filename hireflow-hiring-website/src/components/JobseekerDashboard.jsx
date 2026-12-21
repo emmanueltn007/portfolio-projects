@@ -17,8 +17,8 @@ import Settings from "./jobseeker_dashboard_components/Settings"
 function JobseekerDashboard({ navigate }) {
 
     return (
-        <section className="lg:grid lg:grid-cols-5 gap-2 h-screen">
-            <div className="col-span-1 col-end-2 bg-gray-400 p-2 lg:flex flex-col gap-2 hidden">
+        <section className="lg:grid lg:grid-cols-5 gap-2 min-h-screen">
+            <div className="col-span-1 col-end-2 bg-gray-400 p-2 lg:flex flex-col gap-2 hidden sticky top-16 self-start overflow-y-auto h-[calc(100vh-4rem)]">
                 <h2 className="text-2xl font-bold text-white">Dashboard</h2>
 
                 {/* SIDEBAR LINKS */}
