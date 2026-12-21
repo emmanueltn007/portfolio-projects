@@ -60,7 +60,7 @@ function App() {
   const navigate = useNavigate();
 
   return (
-    <div className="overflow-x-hidden h-screen">
+    <div className="overflow-x-clip min-h-screen">
       <Header navTabs={navTabs} navigate={navigate} />
       <main>
         <Routes>
