@@ -33,10 +33,10 @@ function Jobs() {
                             </span>
                         </div>
                         <div className="flex gap-2">
-                            <button className="bg-blue-400 text-white font-semibold border-2 border-transparent hover:text-blue-400 hover:bg-white hover:border-blue-400 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer">
+                            <button className="text-white bg-green-800 border-2 border-green-800 hover:text-green-800 hover:bg-white transition-all duration-150 ease-in-out font-semibold  px-4 py-1 rounded-sm cursor-pointer">
                                 Apply
                             </button>
-                            <button className="bg-blue-400 text-white font-semibold border-2 border-transparent hover:text-blue-400 hover:bg-white hover:border-blue-400 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer">
+                            <button className="text-white bg-green-800 border-2 border-green-800 hover:text-green-800 hover:bg-white transition-all duration-150 ease-in-out font-semibold  px-4 py-1 rounded-sm cursor-pointer">
                                 View
                             </button>
                         </div>

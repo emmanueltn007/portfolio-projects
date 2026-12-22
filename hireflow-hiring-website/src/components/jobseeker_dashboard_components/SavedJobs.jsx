@@ -27,7 +27,7 @@ function SavedJobs({ recruiters }) {
                                     <span className="text-gray-500 font-semibold">
                                         <span className="text-black">Salary:</span> R{job.salary.min}-R{job.salary.max}
                                     </span>
-                                    <button className="bg-blue-400 text-white font-semibold border-2 border-transparent hover:text-blue-400 hover:bg-white hover:border-blue-400 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer">
+                                    <button className="bg-green-800 text-white font-semibold border-2 border-transparent hover:text-green-800 hover:bg-white hover:border-green-800 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer">
                                         View
                                     </button>
                                 </div>
@@ -42,7 +42,7 @@ function SavedJobs({ recruiters }) {
                 <h4>
                     No saved jobs yet
                 </h4>
-                <button className="bg-blue-400 text-white font-semibold border-2 border-transparent hover:text-blue-400 hover:bg-white hover:border-blue-400 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer self-start">
+                <button className="bg-green-800 text-white font-semibold border-2 border-transparent hover:text-green-800 hover:bg-white hover:border-green-800 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer self-start">
                     Find Jobs
                 </button>
             </div>

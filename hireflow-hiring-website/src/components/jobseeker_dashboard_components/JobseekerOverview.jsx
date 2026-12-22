@@ -62,7 +62,7 @@ function JobseekerOverview({ jobseekerTabs, recruiters }) {
                         <div className="flex items-center h-8 w-full bg-gray-300 rounded-l-full rounded-r-full pl-1">
                             <div className="bg-green-400 h-6 w-4/5 rounded-l-full rounded-r-full"></div>
                         </div>
-                        <button className="bg-blue-400 border-2 border-blue-400 text-white hover:bg-white hover:text-blue-400 duration-150 transition-all ease-in-out font-semibold py-1 rounded-sm cursor-pointer mt-4">
+                        <button className="bg-green-800 border-2 border-green-800 text-white hover:bg-white hover:text-green-800 duration-150 transition-all ease-in-out font-semibold py-1 rounded-sm cursor-pointer mt-4">
                             Complete Profile
                         </button>
                     </div>
@@ -83,7 +83,7 @@ function JobseekerOverview({ jobseekerTabs, recruiters }) {
                                     <span className="text-gray-500 font-semibold">
                                         <span className="text-black">Salary:</span> R{job.salary.min}-R{job.salary.max}
                                     </span>
-                                    <button className="bg-blue-400 text-white font-semibold border-2 border-transparent hover:text-blue-400 hover:bg-white hover:border-blue-400 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer">
+                                    <button className="bg-green-800 text-white font-semibold border-2 border-transparent hover:text-green-800 hover:bg-white hover:border-green-800 transition-all duration-150 ease-in-out px-4 py-1 rounded-sm cursor-pointer">
                                         View
                                     </button>
                                 </div>

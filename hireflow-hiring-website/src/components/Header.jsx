@@ -12,7 +12,7 @@ function Header({ navTabs, navigate }) {
 
     return (
         <header className="bg-white flex justify-between items-center p-2 z-40 sticky top-0">
-            <img className="h-12" src="./images/logo.png" alt="hireflow's logo" />
+            <img className="h-10" src="./images/hireflow-logo.png" alt="hireflow's logo" />
 
             {/* MOBILE NAV */}
             <MobileNav openMenu={openMenu} setOpenMenu={setOpenMenu} navTabs={navTabs} handleMenuOpen={handleMenuOpen} navigate={navigate} />
