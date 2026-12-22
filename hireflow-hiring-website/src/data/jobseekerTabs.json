@@ -1,5 +1,5 @@
 [
-    {"id": 1, "label": "Applied", "number": 12},
-    {"id": 2, "label": "Saved Jobs", "number": 8},
-    {"id": 3, "label": "Interviews", "number": 2}
+  { "id": 1, "label": "Applied", "number": 12, "icon_path": "/icons/paper-plane-solid-full.svg" },
+  { "id": 2, "label": "Saved Jobs", "number": 8, "icon_path": "/icons/bookmark-solid-full.svg" },
+  { "id": 3, "label": "Interviews", "number": 2, "icon_path": "/icons/calendar-days-solid-full.svg" }
 ]

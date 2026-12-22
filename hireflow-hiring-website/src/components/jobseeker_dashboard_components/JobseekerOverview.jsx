@@ -4,28 +4,37 @@ function JobseekerOverview({ jobseekerTabs, recruiters }) {
 
             {/* TABS */}
 
-            <ul className="grid grid-cols-2 max-md:grid-rows-2 lg:grid-cols-3 gap-4 justify-between items-center p-2">
+            <div className="grid grid-cols-2 max-md:grid-rows-2 lg:grid-cols-3 gap-4 p-2">
                 {jobseekerTabs.map((tab) => {
                     return (
-                        <li key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer p-2 flex flex-col gap-2 items-center justify-center rounded-sm ${tab.id < 3 ? "max-lg:col-span-1 max-lg:row-span-1 max-lg:row-start-1" : "max-lg:col-span-2 max-lg:row-span-1 max-lg:row-start-2"}`}>
-                            <span>
-                                {tab.label}
-                            </span>
-                            <span className="text-4xl">
-                                {tab.number}
-                            </span>
-                        </li>
+                        <div key={tab.id} className={`text-gray-600 bg-white font-bold cursor-pointer flex gap-8 p-4 rounded-sm ${tab.id < 3 ? "max-lg:col-span-1 max-lg:row-span-1 max-lg:row-start-1" : "max-lg:col-span-2 max-lg:row-span-1 max-lg:row-start-2"}`}>
+                            <div className="bg-gray-200 rounded-full self-start p-2">
+                                <img className="h-8 text-white " src={tab.icon_path} alt="" />
+                            </div>
+                            
+                            <div className="flex flex-col">
+                                <span className="text-4xl">
+                                    {tab.number}
+                                </span>
+                                <span>
+                                    {tab.label}
+                                </span>
+                                <span className="text-green-500 font-semibold">
+                                    +20%
+                                </span>
+                            </div>
+                        </div>
                     )
                 })}
-            </ul>
-            <div className="grid grid-cols-1 grid-rows-10 md:grid-cols-3 md:grid-rows-5 gap-2 p-2">
+            </div>
+            <div className="flex flex-col gap-4 md:grid-cols-3 md:grid-rows-5 md:gap-2 p-2">
                 <div className="bg-white flex flex-col gap-2 col-span-1 row-span-4 row-start-1 md:col-span-2 md:row-span-3 md:row-start-1 rounded-sm p-4">
                     <h3 className="text-2xl text-gray-600 font-bold">
                         Application Activity
                     </h3>
                     <ul className="font-medium flex flex-col gap-2">
                         <li className="flex flex-col gap-2 bg-gray-100 p-4 rounded-sm">
-                            Retail Buyer 
+                            Retail Buyer
                             <span>
                                 Riverstone Shopfitters Group
                             </span>
@@ -74,7 +83,7 @@ function JobseekerOverview({ jobseekerTabs, recruiters }) {
                         Recommended Jobs
                     </h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                        {recruiters.slice(0,3).map((job) => {
+                        {recruiters.slice(0, 3).map((job) => {
                             return (
                                 <div className="flex flex-col gap-2 bg-gray-100 rounded-sm p-4">
                                     <span className="text-black font-semibold">
