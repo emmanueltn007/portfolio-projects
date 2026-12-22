@@ -27,7 +27,8 @@ function JobseekerDashboard({ navigate }) {
                 <ul className="flex flex-col gap-2">
                     {jobseekerSidebarLinks.map((link) => {
                         return (
-                            <li onClick={() => navigate(link.path)} key={link.id} className="font-bold text-gray-600 bg-white p-2 cursor-pointer rounded-sm">
+                            <li onClick={() => navigate(link.path)} key={link.id} className="flex gap-2 font-bold text-gray-600 bg-white p-2 cursor-pointer rounded-sm">
+                                <img className="w-6" src={link.icons} alt={`${link.label} icon`} />
                                 {link.label}
                             </li>
                         )

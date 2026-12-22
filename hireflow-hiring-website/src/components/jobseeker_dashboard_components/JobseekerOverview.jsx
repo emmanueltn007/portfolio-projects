@@ -1,6 +1,6 @@
 function JobseekerOverview({ jobseekerTabs, recruiters }) {
     return (
-        <div className="flex flex-col col-span-4 col-start-2 bg-blue-400 min-h-screen">
+        <div className="flex flex-col col-span-4 col-start-2 bg-gray-100 min-h-screen">
 
             {/* TABS */}
 
