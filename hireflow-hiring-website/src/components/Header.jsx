@@ -2,7 +2,7 @@ import { useState } from "react";
 import DesktopNav from "./DesktopNav";
 import MobileNav from "./MobileNav";
 
-function Header({ navTabs, navigate }) {
+function Header({ jobseekerSidebarLinks, navTabs, navigate }) {
 
     const [openMenu, setOpenMenu] = useState(false);
 
@@ -15,7 +15,7 @@ function Header({ navTabs, navigate }) {
             <img className="h-10" src="./images/hireflow-logo.png" alt="hireflow's logo" />
 
             {/* MOBILE NAV */}
-            <MobileNav openMenu={openMenu} setOpenMenu={setOpenMenu} navTabs={navTabs} handleMenuOpen={handleMenuOpen} navigate={navigate} />
+            <MobileNav jobseekerSidebarLinks={jobseekerSidebarLinks} openMenu={openMenu} setOpenMenu={setOpenMenu} navTabs={navTabs} handleMenuOpen={handleMenuOpen} navigate={navigate} />
 
             {/* DESKTOP NAV */}
             <DesktopNav navTabs={navTabs} navigate={navigate} />

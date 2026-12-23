@@ -1,6 +1,5 @@
 import { Route } from "react-router";
 import { Routes } from "react-router";
-import jobseekerSidebarLinks from "../data/jobseekerSidebarLinks.json"
 import recruiters from "../data/recruiters.json"
 import Jobs from "./Jobs";
 import jobseekerTabs from "../data/jobseekerTabs.json"
@@ -13,9 +12,10 @@ import Resume from "./jobseeker_dashboard_components/Resume"
 import JobAlerts from "./jobseeker_dashboard_components/JobAlerts"
 import MyProfile from "./jobseeker_dashboard_components/MyProfile"
 import Settings from "./jobseeker_dashboard_components/Settings"
+import SidebarLinks from "./jobseeker_dashboard_components/SidebarLinks";
 
 
-function JobseekerDashboard({ navigate }) {
+function JobseekerDashboard({ jobseekerSidebarLinks ,navigate }) {
 
     return (
         <section className="lg:grid lg:grid-cols-5 gap-2 min-h-screen">
@@ -24,16 +24,7 @@ function JobseekerDashboard({ navigate }) {
 
                 {/* SIDEBAR LINKS */}
 
-                <ul className="flex flex-col gap-2">
-                    {jobseekerSidebarLinks.map((link) => {
-                        return (
-                            <li onClick={() => navigate(link.path)} key={link.id} className="flex items-center gap-2 font-bold text-green-950 bg-white 1 p-2 cursor-pointer rounded-sm">
-                                <img className="w-6" src={link.icons} alt={`${link.label} icon`} />
-                                {link.label}
-                            </li>
-                        )
-                    })}
-                </ul>
+                <SidebarLinks jobseekerSidebarLinks={jobseekerSidebarLinks} navigate={navigate} />
             </div>
 
             {/* ROUTES */}

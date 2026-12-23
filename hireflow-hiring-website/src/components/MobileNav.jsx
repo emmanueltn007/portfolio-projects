@@ -1,4 +1,6 @@
-function MobileNav({ openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate }) {
+import SidebarLinks from "./jobseeker_dashboard_components/SidebarLinks";
+
+function MobileNav({ jobseekerSidebarLinks, openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate }) {
 
     return (
         <nav className="lg:hidden">
@@ -8,7 +10,8 @@ function MobileNav({ openMenu, setOpenMenu, navTabs, handleMenuOpen, navigate })
                 <div className={`h-1 w-8 bg-green-800 rounded-md transition-all duration-300 ease-in-out ${openMenu === true ? "-translate-y-2.5 rotate-45" : ""}`}></div>
             </button>
 
-            <div className={`bg-white flex flex-col gap-4 pt-8 px-8 text-green-800 text-base font-semibold w-full h-screen absolute z-30 top-full transition-all duration-300 ease-in-out ${openMenu === true ? "translate-x-0 left-0" : "translate-x-full"}`}>
+            <div className={`bg-white flex flex-col gap-4 pt-8 pb-8 px-8 text-green-800 text-base font-semibold w-full fixed left-0 top-12 h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain z-30 transition-all duration-300 ease-in-out ${openMenu ? "translate-x-0" : "translate-x-full"}`}>
+                <SidebarLinks jobseekerSidebarLinks={jobseekerSidebarLinks} navigate={navigate} setOpenMenu={setOpenMenu} />
                 {navTabs.map((tab, index) => {
                     function handleClick(e) {
                         e.preventDefault();

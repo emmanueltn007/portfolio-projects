@@ -1,6 +1,7 @@
 
 import { Routes, Route, useNavigate } from "react-router";
 import recruiters from "./data/recruiters.json"
+import jobseekerSidebarLinks from "./data/jobseekerSidebarLinks.json"
 import Companies from "./components/Companies"
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -63,7 +64,7 @@ function App() {
 
   return (
     <div className="overflow-x-clip min-h-screen">
-      <Header navTabs={navTabs} navigate={navigate} />
+      <Header jobseekerSidebarLinks={jobseekerSidebarLinks} navTabs={navTabs} navigate={navigate} />
       <main>
         <Routes>
           <Route path="/" element={<Hero />} />
@@ -72,7 +73,7 @@ function App() {
           <Route path="/companies" element={<Companies />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/about" element={<About />} />
-          <Route path="/jobseeker_dashboard/*" element={<JobseekerDashboard navigate={navigate} />} />
+          <Route path="/jobseeker_dashboard/*" element={<JobseekerDashboard jobseekerSidebarLinks={jobseekerSidebarLinks} navigate={navigate} />} />
           <Route path="/recruiter_dashboard/*" element={<RecruiterDashboard navigate={navigate} />} />
         </Routes>
       </main>
