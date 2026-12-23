@@ -3,6 +3,7 @@ import { Routes } from "react-router";
 import recruiters from "../data/recruiters.json"
 import Jobs from "./Jobs";
 import jobseekerTabs from "../data/jobseekerTabs.json"
+import applicationsOverviewTabs from "../data/applicationsOverviewTabs.json"
 import JobseekerOverview from "./jobseeker_dashboard_components/JobseekerOverview";
 import SavedJobs from "./jobseeker_dashboard_components/SavedJobs"
 import Applications from "./jobseeker_dashboard_components/Applications"
@@ -34,7 +35,7 @@ function JobseekerDashboard({ jobseekerSidebarLinks ,navigate }) {
                     <Route index element={<JobseekerOverview jobseekerTabs={jobseekerTabs} recruiters={recruiters} />} />
                     <Route path="/find_jobs" element={<Jobs />} />
                     <Route path="/saved_jobs" element={<SavedJobs recruiters={recruiters} />} />
-                    <Route path="/applications" element={<Applications />} />
+                    <Route path="/applications" element={<Applications applicationsOverviewTabs={applicationsOverviewTabs} recruiters={recruiters} />} />
                     <Route path="/recommended" element={<Recommended />} />
                     <Route path="/messages" element={<Messages />} />
                     <Route path="/resume" element={<Resume />} />

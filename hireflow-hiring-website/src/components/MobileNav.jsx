@@ -11,7 +11,9 @@ function MobileNav({ jobseekerSidebarLinks, openMenu, setOpenMenu, navTabs, hand
             </button>
 
             <div className={`bg-white flex flex-col gap-4 pt-8 pb-8 px-8 text-green-800 text-base font-semibold w-full fixed left-0 top-12 h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain z-30 transition-all duration-300 ease-in-out ${openMenu ? "translate-x-0" : "translate-x-full"}`}>
+
                 <SidebarLinks jobseekerSidebarLinks={jobseekerSidebarLinks} navigate={navigate} setOpenMenu={setOpenMenu} />
+                
                 {navTabs.map((tab, index) => {
                     function handleClick(e) {
                         e.preventDefault();

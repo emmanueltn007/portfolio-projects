@@ -1,0 +1,6 @@
+[
+  { "id": 1, "label": "Applications", "number": 12, "icon_path": "/icons/paper-plane-solid-full.svg" },
+  { "id": 2, "label": "Under Review", "number": 4, "icon_path": "/icons/bookmark-solid-full.svg" },
+  { "id": 3, "label": "Interviews", "number": 2, "icon_path": "/icons/calendar-days-solid-full.svg" },
+  { "id": 4, "label": "Offers", "number": 1, "icon_path": "/icons/eye-solid-full.svg" }
+]

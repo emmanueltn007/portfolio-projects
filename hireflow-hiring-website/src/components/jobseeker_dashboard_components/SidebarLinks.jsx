@@ -4,7 +4,7 @@ function SidebarLinks({ jobseekerSidebarLinks, navigate, setOpenMenu }) {
             {jobseekerSidebarLinks.map((link) => {
                 function handleClick(e) {
                         e.preventDefault();
-                        setOpenMenu(false);
+                        setOpenMenu?.(false);
                         navigate(link.path);
                     }
                 return (

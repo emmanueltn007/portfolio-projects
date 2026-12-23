@@ -20,7 +20,7 @@ function SavedJobs({ recruiters }) {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                         {recruiters.slice(0,2).map((job) => {
                             return (
-                                <div className="flex flex-col gap-2 bg-gray-100 rounded-sm p-4">
+                                <div key={job.job_id} className="flex flex-col gap-2 bg-gray-100 rounded-sm p-4">
                                     <span className="text-black font-semibold">
                                         {job.company_name}
                                     </span>
