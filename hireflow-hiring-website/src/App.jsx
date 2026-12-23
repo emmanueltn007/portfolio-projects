@@ -1,5 +1,6 @@
 
 import { Routes, Route, useNavigate } from "react-router";
+import recruiters from "./data/recruiters.json"
 import Companies from "./components/Companies"
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -8,6 +9,7 @@ import Resources from "./components/Resources"
 import About from "./components/About"
 import JobseekerDashboard from "./components/JobseekerDashboard";
 import RecruiterDashboard from "./components/RecruiterDashboard";
+import JobDetails from "./components/JobDetails";
 
 // function App () {
 //   const [ recruitersList, setRecruitersList ] = useState([]);
@@ -65,7 +67,8 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<Hero />} />
-          <Route path="/jobs" element={<Jobs />} />
+          <Route path="/jobs/" element={<Jobs navigate={navigate} />} />
+          <Route path="/jobs/:id" element={<JobDetails recruiters={recruiters} />} />
           <Route path="/companies" element={<Companies />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/about" element={<About />} />

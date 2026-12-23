@@ -1,6 +1,7 @@
+import { Link } from "react-router"
 import recruiters from "../data/recruiters.json"
 
-function Jobs() {
+function Jobs({ navigate }) {
 
     return (
         <div className="bg-gray-300 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 p-2 gap-2 h-full">
@@ -36,9 +37,13 @@ function Jobs() {
                             <button className="text-white bg-green-800 border-2 border-green-800 hover:text-green-800 hover:bg-white transition-all duration-150 ease-in-out font-semibold  px-4 py-1 rounded-sm cursor-pointer">
                                 Apply
                             </button>
-                            <button className="text-white bg-green-800 border-2 border-green-800 hover:text-green-800 hover:bg-white transition-all duration-150 ease-in-out font-semibold  px-4 py-1 rounded-sm cursor-pointer">
+                            <button onClick={() => navigate("/job_details")} className="text-white bg-green-800 border-2 border-green-800 hover:text-green-800 hover:bg-white transition-all duration-150 ease-in-out font-semibold  px-4 py-1 rounded-sm cursor-pointer">
                                 View
                             </button>
+
+                            <Link to={`/jobs/${recruiter.job_id}`}>
+                            View
+                            </Link>
                         </div>
                     </div>
                 )
