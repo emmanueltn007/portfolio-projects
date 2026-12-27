@@ -10,7 +10,7 @@ function MobileNav({ jobseekerSidebarLinks, openMenu, setOpenMenu, navTabs, hand
                 <div className={`h-1 w-8 bg-green-800 rounded-md transition-all duration-300 ease-in-out ${openMenu === true ? "-translate-y-2.5 rotate-45" : ""}`}></div>
             </button>
 
-            <div className={`bg-white flex flex-col gap-4 pt-8 pb-8 px-8 text-green-800 text-base font-semibold w-full fixed left-0 top-12 h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain z-30 transition-all duration-300 ease-in-out ${openMenu ? "translate-x-0" : "translate-x-full"}`}>
+            <div className={`bg-white flex flex-col gap-4 pt-8 pb-8 px-8 text-green-800 text-base font-semibold w-full fixed left-0 top-14 h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain z-30 transition-all duration-300 ease-in-out ${openMenu ? "translate-x-0" : "translate-x-full"}`}>
 
                 <SidebarLinks jobseekerSidebarLinks={jobseekerSidebarLinks} navigate={navigate} setOpenMenu={setOpenMenu} />
                 
@@ -27,7 +27,7 @@ function MobileNav({ jobseekerSidebarLinks, openMenu, setOpenMenu, navTabs, hand
                     );
                 })}
 
-                <div className="flex flex-col lg:flex-row items-center gap-4 ">
+                <div className="flex flex-col md:flex-row items-center gap-4 ">
                     <button onClick={() => {navigate("/jobseeker_dashboard"); setOpenMenu(false)}} className="text-white bg-green-800 font-bold px-4 py-2 rounded-md cursor-pointer max-lg:w-full">
                         Jobseeker
                     </button>
