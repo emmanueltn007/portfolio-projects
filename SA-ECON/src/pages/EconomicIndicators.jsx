@@ -1,7 +1,7 @@
 function EconomicIndicators () {
     return (
-        <div>
-            This is the Economic Indicators Page!!
+        <div className="p-2 md:p-6 lg:p-6">
+            
         </div>
     );
 }
