@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "isIllustrative": true,
+    "preparedOn": "2026-12-30",
+    "note": "Fictional figures for development only"
+  },
+  "rates": [
+    {
+      "id": "repo-rate",
+      "name": "Repo rate",
+      "category": "Monetary",
+      "value": 6.75,
+      "previousValue": 7.0,
+      "change": -0.25,
+      "unit": "%",
+      "changeType": "points",
+      "period": "Nov 2026",
+      "frequency": "Per meeting",
+      "source": "SARB",
+      "description": "Rate at which the Reserve Bank lends to commercial banks."
+    },
+    {
+      "id": "prime-rate",
+      "name": "Prime rate",
+      "category": "Monetary",
+      "value": 10.25,
+      "previousValue": 10.5,
+      "change": -0.25,
+      "unit": "%",
+      "changeType": "points",
+      "period": "Nov 2026",
+      "frequency": "Per meeting",
+      "source": "SARB",
+      "description": "Benchmark lending rate used by banks."
+    }
+  ]
+}

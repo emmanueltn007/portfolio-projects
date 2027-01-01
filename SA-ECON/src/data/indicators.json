@@ -1,0 +1,213 @@
+{
+  "metadata": {
+    "isIllustrative": true,
+    "preparedOn": "2026-12-30",
+    "note": "Fictional figures for development only"
+  },
+  "indicators": [
+    {
+      "id": "gdp-growth",
+      "name": "GDP growth",
+      "category": "Growth",
+      "value": 1.2,
+      "previousValue": 0.9,
+      "change": 0.3,
+      "unit": "%",
+      "changeType": "points",
+      "period": "Q3 2026",
+      "frequency": "Quarterly",
+      "source": "Stats SA",
+      "description": "Change in the inflation-adjusted value of goods and services produced."
+    },
+    {
+      "id": "gdp-per-capita",
+      "name": "GDP per capita",
+      "category": "Growth",
+      "value": 78400,
+      "previousValue": 78090,
+      "change": 0.4,
+      "unit": "ZAR",
+      "changeType": "percent",
+      "period": "2025",
+      "frequency": "Annual",
+      "source": "Stats SA",
+      "description": "Economic output per person."
+    },
+    {
+      "id": "inflation",
+      "name": "Headline CPI",
+      "category": "Inflation",
+      "value": 3.5,
+      "previousValue": 3.8,
+      "change": -0.3,
+      "unit": "%",
+      "changeType": "points",
+      "period": "Nov 2026",
+      "frequency": "Monthly",
+      "source": "Stats SA",
+      "description": "Annual change in consumer prices."
+    },
+    {
+      "id": "core-cpi",
+      "name": "Core CPI",
+      "category": "Inflation",
+      "value": 3.2,
+      "previousValue": 3.3,
+      "change": -0.1,
+      "unit": "%",
+      "changeType": "points",
+      "period": "Nov 2026",
+      "frequency": "Monthly",
+      "source": "Stats SA",
+      "description": "Consumer inflation excluding food, non-alcoholic drinks, fuel and energy."
+    },
+    {
+      "id": "ppi",
+      "name": "Producer prices (PPI)",
+      "category": "Inflation",
+      "value": 2.8,
+      "previousValue": 3.0,
+      "change": -0.2,
+      "unit": "%",
+      "changeType": "points",
+      "period": "Nov 2026",
+      "frequency": "Monthly",
+      "source": "Stats SA",
+      "description": "Annual change in producer prices."
+    },
+    {
+      "id": "unemployment",
+      "name": "Unemployment",
+      "category": "Labour",
+      "value": 32.1,
+      "previousValue": 32.5,
+      "change": -0.4,
+      "unit": "%",
+      "changeType": "points",
+      "period": "Q3 2026",
+      "frequency": "Quarterly",
+      "source": "Stats SA",
+      "description": "Share of the labour force that is unemployed."
+    },
+    {
+      "id": "employment",
+      "name": "Employment",
+      "category": "Labour",
+      "value": 17.1,
+      "previousValue": 17.0,
+      "change": 0.6,
+      "unit": "million",
+      "changeType": "percent",
+      "period": "Q3 2026",
+      "frequency": "Quarterly",
+      "source": "Stats SA",
+      "description": "Number of employed people."
+    }
+  ],
+  "history": {
+    "inflation": [
+      {
+        "date": "2025-12-01",
+        "value": 4.4
+      },
+      {
+        "date": "2026-01-01",
+        "value": 4.3
+      },
+      {
+        "date": "2026-02-01",
+        "value": 4.2
+      },
+      {
+        "date": "2026-03-01",
+        "value": 4.1
+      },
+      {
+        "date": "2026-04-01",
+        "value": 4.0
+      },
+      {
+        "date": "2026-05-01",
+        "value": 4.0
+      },
+      {
+        "date": "2026-06-01",
+        "value": 3.9
+      },
+      {
+        "date": "2026-07-01",
+        "value": 3.8
+      },
+      {
+        "date": "2026-08-01",
+        "value": 3.9
+      },
+      {
+        "date": "2026-09-01",
+        "value": 3.7
+      },
+      {
+        "date": "2026-10-01",
+        "value": 3.8
+      },
+      {
+        "date": "2026-11-01",
+        "value": 3.5
+      }
+    ],
+    "gdp-growth": [
+      {
+        "date": "2025-09-30",
+        "label": "Q3 2025",
+        "value": 0.6
+      },
+      {
+        "date": "2025-12-31",
+        "label": "Q4 2025",
+        "value": 0.8
+      },
+      {
+        "date": "2026-03-31",
+        "label": "Q1 2026",
+        "value": 0.7
+      },
+      {
+        "date": "2026-06-30",
+        "label": "Q2 2026",
+        "value": 0.9
+      },
+      {
+        "date": "2026-09-30",
+        "label": "Q3 2026",
+        "value": 1.2
+      }
+    ],
+    "unemployment": [
+      {
+        "date": "2025-09-30",
+        "label": "Q3 2025",
+        "value": 33.0
+      },
+      {
+        "date": "2025-12-31",
+        "label": "Q4 2025",
+        "value": 32.9
+      },
+      {
+        "date": "2026-03-31",
+        "label": "Q1 2026",
+        "value": 32.7
+      },
+      {
+        "date": "2026-06-30",
+        "label": "Q2 2026",
+        "value": 32.5
+      },
+      {
+        "date": "2026-09-30",
+        "label": "Q3 2026",
+        "value": 32.1
+      }
+    ]
+  }
+}

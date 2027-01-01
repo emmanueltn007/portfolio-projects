@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "isIllustrative": true,
+    "preparedOn": "2026-12-30",
+    "note": "Fictional figures for development only"
+  },
+  "exchangeRates": [
+    {
+      "pair": "USD/ZAR",
+      "rate": 18.2,
+      "previousClose": 18.31,
+      "history": [
+        18.9,
+        18.7,
+        18.75,
+        18.45,
+        18.31,
+        18.2
+      ]
+    },
+    {
+      "pair": "GBP/ZAR",
+      "rate": 23.1,
+      "previousClose": 23.02,
+      "history": [
+        23.6,
+        23.4,
+        22.7,
+        22.9,
+        23.02,
+        23.1
+      ]
+    },
+    {
+      "pair": "EUR/ZAR",
+      "rate": 19.4,
+      "previousClose": 19.47,
+      "history": [
+        20.1,
+        19.9,
+        19.7,
+        19.25,
+        19.47,
+        19.4
+      ]
+    }
+  ]
+}

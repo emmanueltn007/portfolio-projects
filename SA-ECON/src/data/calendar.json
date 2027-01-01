@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "isIllustrative": true,
+    "preparedOn": "2026-12-30",
+    "note": "Fictional figures for development only"
+  },
+  "events": [
+    {
+      "id": 1,
+      "date": "2026-12-08",
+      "event": "GDP growth, Q3",
+      "category": "Growth",
+      "previous": 0.9,
+      "forecast": 1.1,
+      "actual": 1.2,
+      "status": "Released"
+    },
+    {
+      "id": 2,
+      "date": "2027-01-14",
+      "event": "CPI",
+      "category": "Inflation",
+      "previous": 3.5,
+      "forecast": 3.4,
+      "actual": null,
+      "status": "Upcoming"
+    },
+    {
+      "id": 3,
+      "date": "2027-01-15",
+      "event": "PPI",
+      "category": "Inflation",
+      "previous": 2.8,
+      "forecast": 2.9,
+      "actual": null,
+      "status": "Upcoming"
+    },
+    {
+      "id": 4,
+      "date": "2027-01-20",
+      "event": "Retail sales",
+      "category": "Growth",
+      "previous": 1.2,
+      "forecast": 1.4,
+      "actual": null,
+      "status": "Upcoming"
+    },
+    {
+      "id": 5,
+      "date": null,
+      "event": "Employment survey",
+      "category": "Labour",
+      "previous": 17.1,
+      "forecast": null,
+      "actual": null,
+      "status": "Delayed"
+    }
+  ]
+}
